@@ -1,3 +1,3 @@
 import_data.py
-student_marks.csv
-student-marks-dataset.zip
+*.csv
+*.zip
